@@ -96,9 +96,8 @@ export default function FTL() {
               <div className="ftl-card-icon">FB</div>
               <h3 className="ftl-card-title">Flatbed</h3>
               <p className="ftl-card-text">
-                Open-deck trailers designed for oversized, heavy, or irregular
-                cargo. Includes step deck and specialized configurations for
-                construction equipment and industrial shipments.
+                Open-deck trailers for freight that needs side or top loading.
+                Suited to construction equipment and industrial shipments.
               </p>
             </div>
             <div className="ftl-card">
@@ -106,8 +105,8 @@ export default function FTL() {
               <h3 className="ftl-card-title">Specialized Equipment</h3>
               <p className="ftl-card-text">
                 Custom transport solutions for unique freight requirements
-                including high-value goods, hazmat cargo, and project-based
-                shipments requiring special handling or permits.
+                including high-value goods and hazmat cargo that need special
+                handling.
               </p>
             </div>
             <div className="ftl-card">

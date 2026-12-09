@@ -23,7 +23,7 @@ const industries = [
     name: 'Hazmat', href: '/services/hazmat',
     icon: '/assets/images/industry/hazmat.png', hoverIcon: '/assets/images/industry/hover-hazmat.png',
     thumb: '/assets/images/industry/thumb-hazmat.png',
-    desc: 'Ensure the integrity of your medical or pharmaceutical cargo', iconStyle: { width: '120px', height: '120px' }, imgStyle: { marginTop: '10px' }
+    desc: 'Hazmat coordination for Class 2, 3 and 8 shipments', iconStyle: { width: '120px', height: '120px' }, imgStyle: { marginTop: '10px' }
   },
   {
     name: 'Warehousing', href: '/services/warehousing',

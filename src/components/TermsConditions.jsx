@@ -43,6 +43,10 @@ export default function TermsConditions() {
           Corp.
         </p>
 
+        <p style={{ marginBottom: 30, lineHeight: 1.8, color: '#444' }}>
+          <strong>Effective date:</strong> December 9, 2026
+        </p>
+
         {/* Services */}
         <h3
           style={{
@@ -72,6 +76,32 @@ export default function TermsConditions() {
           <li>Documentation assistance</li>
           <li>Appointment scheduling and follow-ups</li>
         </ul>
+
+        {[
+          {
+            title: 'Our Role:',
+            text: 'Supply Stream Corp is a licensed freight broker (MC 97727005, USDOT 4578089). We arrange transportation with independent motor carriers. We do not own trucks or take possession of freight.',
+          },
+          {
+            title: 'Payment Terms:',
+            text: 'Invoices are due within 30 days of the invoice date unless otherwise agreed in writing. Billing questions must be raised within 30 days of the invoice date.',
+          },
+          {
+            title: 'Cargo Claims and Liability:',
+            text: 'The motor carrier hauling the load is responsible for loss of or damage to cargo, as provided by federal law (49 U.S.C. § 14706). Claims must be submitted in writing within 9 months of delivery. We will help you file and follow up on a claim with the carrier. Supply Stream Corp is not liable for cargo loss or damage, or for delays, except where caused by our own negligence.',
+          },
+          {
+            title: 'Governing Law:',
+            text: 'These terms are governed by the laws of the State of New York and applicable federal law. Any dispute will be handled in the state or federal courts located in Kings County, New York.',
+          },
+        ].map((s) => (
+          <div key={s.title}>
+            <h3 style={{ fontFamily: 'var(--font-mono)', fontSize: '0.9rem', color: 'var(--color-primary)', marginBottom: 15, letterSpacing: '0.1em', textTransform: 'uppercase' }}>
+              {s.title}
+            </h3>
+            <p style={{ marginBottom: 30, lineHeight: 1.8, color: '#444' }}>{s.text}</p>
+          </div>
+        ))}
 
         {/* SMS Consent Communication */}
         <h3

@@ -121,28 +121,14 @@ export default function OTR() {
               </p>
               <ul className="otr-service-list">
                 <li>Priority Dispatching</li>
-                <li>Team Driver Options</li>
                 <li>Time-Critical Deliveries</li>
                 <li>Status Updates</li>
               </ul>
             </div>
             <div className="otr-service-card">
-              <h3 className="otr-service-title">Specialized Freight</h3>
-              <p className="otr-service-text">
-                Custom transportation solutions for oversized, high-value, project-based, or specialized
-                freight requiring additional planning and expertise.
-              </p>
-              <ul className="otr-service-list">
-                <li>Oversized Loads</li>
-                <li>Heavy Haul Transportation</li>
-                <li>Project Cargo</li>
-                <li>Specialized Equipment</li>
-              </ul>
-            </div>
-            <div className="otr-service-card">
               <h3 className="otr-service-title">Temperature-Controlled Freight</h3>
               <p className="otr-service-text">
-                Reliable refrigerated transportation solutions for food products, pharmaceuticals, and
+                Reliable refrigerated transportation solutions for food products and
                 temperature-sensitive goods.
               </p>
               <ul className="otr-service-list">

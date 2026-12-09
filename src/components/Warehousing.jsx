@@ -158,10 +158,6 @@ export default function Warehousing() {
               <p>Work-in-process inventory and finished goods management for production facilities.</p>
             </div>
             <div className="warehousing-industry-item">
-              <h3>Pharmaceutical</h3>
-              <p>Temperature-controlled storage for pharmaceutical products through partner facilities.</p>
-            </div>
-            <div className="warehousing-industry-item">
               <h3>Automotive</h3>
               <p>Just-in-time inventory management and parts distribution supporting automotive supply chains.</p>
             </div>

@@ -96,7 +96,7 @@ export default function Warehousing() {
             <div className="warehousing-service-card">
               <h3 className="warehousing-service-title">Temperature-Controlled Storage</h3>
               <p className="warehousing-service-text">
-                Specialized warehousing for temperature-sensitive products, with continuous monitoring and compliance with industry regulations.
+                Specialized warehousing for temperature-sensitive products through partner facilities that meet temperature-control requirements.
               </p>
               <ul className="warehousing-service-list">
                 <li>Cold &amp; Frozen Storage</li>
@@ -131,9 +131,9 @@ export default function Warehousing() {
               </p>
             </div>
             <div className="warehousing-card">
-              <h3 className="warehousing-card-title">Experienced Teams</h3>
+              <h3 className="warehousing-card-title">Experienced Partners</h3>
               <p className="warehousing-card-text">
-                Skilled warehouse professionals dedicated to accuracy, safety, and continuous improvement in every operation.
+                Our partner warehouses are run by skilled teams.
               </p>
             </div>
           </div>
@@ -151,7 +151,7 @@ export default function Warehousing() {
             </div>
             <div className="warehousing-industry-item">
               <h3>Food &amp; Beverage</h3>
-              <p>Temperature-controlled warehousing and distribution for perishable goods with full compliance.</p>
+              <p>Temperature-controlled warehousing and distribution for perishable goods through partner facilities that meet food-safety requirements.</p>
             </div>
             <div className="warehousing-industry-item">
               <h3>Manufacturing</h3>
@@ -196,7 +196,7 @@ export default function Warehousing() {
             <span className="warehousing-cta-badge">GET STARTED</span>
             <h2 className="warehousing-cta-title">Need Warehousing Solutions?</h2>
             <p className="warehousing-cta-text">
-              Partner with Supply Stream Corp for reliable warehousing services backed by industry expertise, advanced technology, and dedicated support teams.
+              Partner with Supply Stream Corp for reliable warehousing services backed by industry expertise and dedicated support teams.
             </p>
             <div className="warehousing-cta-actions">
               <Link to="/contact-us" className="warehousing-cta-btn warehousing-cta-btn-primary">

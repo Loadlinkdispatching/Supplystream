@@ -155,7 +155,7 @@ export default function Warehousing() {
             </div>
             <div className="warehousing-industry-item">
               <h3>Manufacturing</h3>
-              <p>Raw material storage, work-in-process inventory, and finished goods management for production facilities.</p>
+              <p>Work-in-process inventory and finished goods management for production facilities.</p>
             </div>
             <div className="warehousing-industry-item">
               <h3>Pharmaceutical</h3>

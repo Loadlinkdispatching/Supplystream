@@ -164,53 +164,6 @@ export default function AboutUs() {
         </div>
       </section>
 
-      {/* Trusted Partners */}
-      <section className="section">
-        <div className="container">
-          <div style={{ textAlign: 'center', marginBottom: 60 }}>
-            <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', letterSpacing: '0.15em', color: 'var(--color-accent)', textTransform: 'uppercase' }}>Carrier Payments</span>
-            <h2 style={{ fontSize: 'clamp(1.4rem, 3vw, 2rem)', color: 'var(--color-primary)', marginTop: 16, fontFamily: 'var(--font-mono)', fontWeight: 400 }}>We work with carriers using these factoring companies</h2>
-          </div>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: 24, alignItems: 'center', justifyItems: 'center' }}>
-            {[
-              { name: 'RTS Financial', highlight: true },
-              { name: 'Apex Capital', highlight: false },
-              { name: 'Triumph', highlight: false },
-              { name: 'eCapital', highlight: false },
-              { name: 'OTR Solutions', highlight: false },
-              { name: 'Love Financial', highlight: false },
-            ].map((item, i) => (
-              <div
-                key={i}
-                style={{
-                  ...stagger(i),
-                  padding: '24px 20px',
-                  background: item.highlight ? 'var(--color-white)' : 'var(--color-off-white)',
-                  borderRadius: 12,
-                  textAlign: 'center',
-                  fontWeight: 700,
-                  color: item.highlight ? 'var(--color-primary)' : 'var(--color-mid-gray)',
-                  fontSize: 15,
-                  fontFamily: 'var(--font-mono)',
-                  letterSpacing: '0.08em',
-                  filter: item.highlight ? 'grayscale(0%)' : 'grayscale(100%)',
-                  opacity: item.highlight ? 1 : 0.5,
-                  transform: item.highlight ? 'scale(1.08)' : 'none',
-                  boxShadow: item.highlight ? '0 8px 30px rgba(6, 24, 61, 0.08)' : 'none',
-                  transition: 'all 0.4s ease',
-                  cursor: 'default',
-                  width: '100%',
-                }}
-                onMouseEnter={(e) => { e.currentTarget.style.filter = 'grayscale(0%)'; e.currentTarget.style.opacity = '1'; e.currentTarget.style.transform = 'scale(1.08)'; e.currentTarget.style.background = 'var(--color-white)'; e.currentTarget.style.boxShadow = '0 8px 30px rgba(6, 24, 61, 0.08)'; e.currentTarget.style.color = 'var(--color-primary)'; }}
-                onMouseLeave={(e) => { e.currentTarget.style.filter = 'grayscale(100%)'; e.currentTarget.style.opacity = '0.5'; e.currentTarget.style.transform = ''; e.currentTarget.style.background = 'var(--color-off-white)'; e.currentTarget.style.boxShadow = ''; e.currentTarget.style.color = 'var(--color-mid-gray)'; }}
-              >
-                {item.name}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Core Values */}
       <section className="section">
         <div className="container">

@@ -173,13 +173,13 @@ export default function TermsConditions() {
         >
           For support, text <strong>HELP</strong> or contact us at{' '}
           <a
-            href="mailto:info@supplystreamcorp.com"
+            href="mailto:support@supplystreamcorp.com"
             style={{
               color: 'var(--color-primary)',
               fontWeight: 600,
             }}
           >
-            info@supplystreamcorp.com
+            support@supplystreamcorp.com
           </a>
           .
         </p>

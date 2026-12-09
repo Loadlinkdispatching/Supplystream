@@ -30,7 +30,7 @@ export default function Footer() {
       setEmail('');
     } catch (err) {
       console.error('EmailJS error:', err);
-      alert("Sorry, we couldn't subscribe you right now. Please email info@supplystreamcorp.com or call (347) 205-8368.");
+      alert("Sorry, we couldn't subscribe you right now. Please email support@supplystreamcorp.com or call (347) 205-8368.");
     } finally {
       setLoading(false);
     }
@@ -69,7 +69,7 @@ export default function Footer() {
             <div className="footer-col">
               <h4 className="footer-col-title">Connect</h4>
               <ul className="footer-col-links">
-                <li><span>info@supplystreamcorp.com</span></li>
+                <li><span>support@supplystreamcorp.com</span></li>
                 <li className="footer-phone"><span>+1 (347) 205-8368</span></li>
                 <li className="footer-phone"><span>1223 DESMOND CT FL 3, BROOKLYN, NY, 11235</span></li>
                 <li className="footer-phone"><span>MC 97727005 · USDOT 4578089</span></li>

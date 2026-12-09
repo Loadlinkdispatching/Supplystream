@@ -11,7 +11,7 @@ export default function LoadTracking() {
             <span className="lt-hero-badge">LOAD TRACKING</span>
             <h1 className="lt-hero-title">Track Your Shipment</h1>
             <p className="lt-hero-subtitle">
-              Track your load: email <a href="mailto:info@supplystreamcorp.com">info@supplystreamcorp.com</a> or call <a href="tel:+13472058368">+1 (347) 205-8368</a> with your load number, and our team will send a live update.
+              Track your load: email <a href="mailto:support@supplystreamcorp.com">support@supplystreamcorp.com</a> or call <a href="tel:+13472058368">+1 (347) 205-8368</a> with your load number, and our team will send a live update.
             </p>
           </div>
         </div>

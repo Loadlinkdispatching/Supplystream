@@ -66,9 +66,9 @@ export default function TermsConditions() {
           }}
         >
           <li>Load sourcing and freight matching</li>
-          <li>Rate negotiation with carriers and brokers</li>
-          <li>Broker and shipper communication</li>
-          <li>Dispatch coordination and support</li>
+          <li>Rate negotiation with carriers</li>
+          <li>Shipper and carrier communication</li>
+          <li>Carrier coordination and support</li>
           <li>Documentation assistance</li>
           <li>Appointment scheduling and follow-ups</li>
         </ul>
@@ -215,7 +215,7 @@ export default function TermsConditions() {
             color: '#444',
           }}
         >
-          Message frequency may vary depending on active dispatching and
+          Message frequency may vary depending on active loads and
           shipment activity.
         </p>
 

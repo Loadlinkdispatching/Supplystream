@@ -19,7 +19,7 @@ export default function PrivacyPolicy() {
         </ul>
 
         <h3 style={{ fontFamily: 'var(--font-mono)', fontSize: '0.9rem', color: 'var(--color-primary)', marginBottom: 15, letterSpacing: '0.1em', textTransform: 'uppercase' }}>Use of Information:</h3>
-        <p style={{ marginBottom: 30, lineHeight: 1.8, color: '#444' }}>Information may be used for freight brokerage services, load coordination, carrier dispatching, customer communication, shipment tracking, billing, appointment scheduling, compliance verification, and customer support.</p>
+        <p style={{ marginBottom: 30, lineHeight: 1.8, color: '#444' }}>Information may be used for freight brokerage services, load coordination, carrier coordination, customer communication, shipment tracking, billing, appointment scheduling, compliance verification, and customer support.</p>
 
         <h3 style={{ fontFamily: 'var(--font-mono)', fontSize: '0.9rem', color: 'var(--color-primary)', marginBottom: 15, letterSpacing: '0.1em', textTransform: 'uppercase' }}>SMS Privacy Disclosure:</h3>
         <p style={{ marginBottom: 30, lineHeight: 1.8, color: '#444' }}>Mobile opt-in, SMS consent, and phone numbers collected for SMS communication purposes will not be shared with any third parties or affiliates for marketing purposes.</p>

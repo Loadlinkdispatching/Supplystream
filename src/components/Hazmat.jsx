@@ -9,9 +9,9 @@ export default function Hazmat() {
             <span className="hazmat-hero-badge">HAZARDOUS MATERIALS</span>
             <h1 className="hazmat-hero-title">Hazardous Materials (HAZMAT) Transportation</h1>
             <p className="hazmat-hero-subtitle">
-              Compliant and safe transportation of hazardous materials. Fully
-              certified carriers, strict safety protocols, and expert regulatory
-              compliance support for all hazardous cargo classes.
+              Compliant and safe transportation of hazardous materials. Hazmat
+              coordination for Class 2, 3 and 8 shipments with carriers that hold
+              the required endorsements.
             </p>
             <div className="hazmat-hero-tags">
               <span className="hazmat-hero-tag">Fully Certified Carriers</span>
@@ -55,7 +55,7 @@ export default function Hazmat() {
       <section className="hazmat-overview">
         <div className="container">
           <div className="hazmat-section-label">OVERVIEW</div>
-          <h2 className="hazmat-section-title">Safe, Compliant, Fully Controlled</h2>
+          <h2 className="hazmat-section-title">Safe, Compliant Hazmat Coordination</h2>
           <p className="hazmat-section-desc">
             We coordinate hazmat shipments with carriers that hold the required
             hazmat endorsements, insurance and safety records. We help with
@@ -107,24 +107,24 @@ export default function Hazmat() {
               </p>
             </div>
             <div className="hazmat-card">
-              <h3 className="hazmat-card-title">Advanced Safety Systems</h3>
+              <h3 className="hazmat-card-title">Carrier Vetting</h3>
               <p className="hazmat-card-text">
-                Comprehensive training programs, emergency response planning,
-                and regular equipment inspections.
+                We check each carrier&apos;s hazmat endorsement, insurance and safety
+                record before booking.
               </p>
             </div>
             <div className="hazmat-card">
-              <h3 className="hazmat-card-title">Full Regulatory Compliance</h3>
+              <h3 className="hazmat-card-title">Documentation Help</h3>
               <p className="hazmat-card-text">
-                Complete documentation and filings including shipping papers,
-                labels, placards, and regulatory submissions.
+                We help prepare shipping papers and confirm the carrier has the
+                correct placards.
               </p>
             </div>
             <div className="hazmat-card">
-              <h3 className="hazmat-card-title">Secure Transport</h3>
+              <h3 className="hazmat-card-title">Hazmat-Qualified Carriers</h3>
               <p className="hazmat-card-text">
-                Dedicated equipment and trained carriers ensuring safe and
-                compliant transportation of hazardous materials.
+                We book carriers qualified and equipped to haul your hazardous
+                materials.
               </p>
             </div>
           </div>
@@ -137,8 +137,8 @@ export default function Hazmat() {
             <span className="hazmat-cta-badge">GET STARTED</span>
             <h2 className="hazmat-cta-title">Need Safe &amp; Compliant Hazmat Transport?</h2>
             <p className="hazmat-cta-text">
-              Contact Supply Stream Corp today for tailored hazmat logistics
-              solutions that meet all regulatory requirements.
+              Contact Supply Stream Corp today for hazmat coordination with
+              qualified carriers.
             </p>
             <div className="hazmat-cta-actions">
               <Link to="/contact-us" className="hazmat-cta-btn hazmat-cta-btn-primary">

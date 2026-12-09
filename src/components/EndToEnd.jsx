@@ -29,7 +29,7 @@ export default function EndToEnd() {
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z" />
               </svg>
-              <span>24/7 Support</span>
+              <span>Extended-Hours Support</span>
             </div>
           </div>
         </div>
@@ -44,9 +44,9 @@ export default function EndToEnd() {
             to ensure your freight arrives on time and on budget.
           </p>
           <p className="endtoend-section-desc">
-            Our end-to-end approach eliminates handoff gaps, reduces transit times, and
+            Our end-to-end approach helps avoid handoff gaps and
             provides you with a single point of accountability for every shipment. With
-            advanced tracking and proactive communication, you stay informed at every stage.
+            regular load updates and proactive communication, you stay informed at every stage.
           </p>
           <div className="endtoend-grid">
             <div className="endtoend-card">
@@ -112,7 +112,7 @@ export default function EndToEnd() {
             </div>
             <div className="endtoend-service-item">
               <span className="endtoend-service-marker" />
-              <span>Hazardous Materials (Hazmat) Transport</span>
+              <span>Hazmat Coordination</span>
             </div>
             <div className="endtoend-service-item">
               <span className="endtoend-service-marker" />

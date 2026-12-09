@@ -2,9 +2,9 @@ export default function PrivacyPolicy() {
   return (
     <section className="section" style={{ paddingTop: 120, paddingBottom: 80 }}>
       <div className="container" style={{ maxWidth: 800, margin: '0 auto' }}>
-        <h1 style={{ fontSize: '2rem', fontFamily: 'var(--font-mono)', marginBottom: 10, color: 'var(--color-primary)' }}>Supply Stream Corporation – Privacy Policy</h1>
+        <h1 style={{ fontSize: '2rem', fontFamily: 'var(--font-mono)', marginBottom: 10, color: 'var(--color-primary)' }}>Supply Stream Corp – Privacy Policy</h1>
         <h2 style={{ fontSize: '1.2rem', fontFamily: 'var(--font-mono)', marginBottom: 30, color: 'var(--color-accent)', fontWeight: 400 }}>Privacy Policy</h2>
-        <p style={{ marginBottom: 30, lineHeight: 1.8, color: '#444' }}>This Privacy Policy explains how Supply Stream Corporation collects, uses, stores, and protects customer and carrier information.</p>
+        <p style={{ marginBottom: 30, lineHeight: 1.8, color: '#444' }}>This Privacy Policy explains how Supply Stream Corp collects, uses, stores, and protects customer and carrier information.</p>
 
         <h3 style={{ fontFamily: 'var(--font-mono)', fontSize: '0.9rem', color: 'var(--color-primary)', marginBottom: 15, letterSpacing: '0.1em', textTransform: 'uppercase' }}>Information Collected:</h3>
         <ul style={{ marginBottom: 30, paddingLeft: 20, lineHeight: 2, color: '#444' }}>

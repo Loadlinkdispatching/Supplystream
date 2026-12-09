@@ -16,7 +16,7 @@ export default function TermsConditions() {
             color: 'var(--color-primary)',
           }}
         >
-          Supply Stream Corporation – Terms &amp; Conditions
+          Supply Stream Corp – Terms &amp; Conditions
         </h1>
 
         <h2
@@ -40,7 +40,7 @@ export default function TermsConditions() {
         >
           These Terms &amp; Conditions govern the use of freight brokerage and
           logistics coordination services provided by Supply Stream
-          Corporation.
+          Corp.
         </p>
 
         {/* Services */}
@@ -278,7 +278,7 @@ export default function TermsConditions() {
           }}
         >
           You may opt in to receive SMS communications from Supply Stream
-          Corporation through online forms or direct business communication
+          Corp through online forms or direct business communication
           consent.
         </p>
 

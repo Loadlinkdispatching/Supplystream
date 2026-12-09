@@ -59,27 +59,14 @@ export default function Header() {
                   <div className="mega-menu-inner">
                     <div className="mega-col mega-col-links">
                       <ul className="mega-main-links mega-main-links-vertical">
-                        <li><Link to="/services/supply-chain" onClick={() => setMenuOpen(false)}>Supply Chain Solutions</Link></li>
-                        <li><Link to="/services/end-to-end" onClick={() => setMenuOpen(false)}>End-to-End Transportation</Link></li>
-                        <li><Link to="/services/warehousing-storage" onClick={() => setMenuOpen(false)}>Warehousing &amp; Storage</Link></li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </li>
-              <li className="nav-item has-mega">
-                <a className="nav-link" onClick={handleNavClick}>
-                  Freight Services <i className="fas fa-chevron-down nav-arrow"></i>
-                </a>
-                <div className="mega-menu">
-                  <div className="mega-menu-inner">
-                    <div className="mega-col mega-col-links">
-                      <ul className="mega-main-links mega-main-links-vertical">
                         <li><Link to="/otr" onClick={() => setMenuOpen(false)}>OTR</Link></li>
-                        <li><Link to="/services/drayage" onClick={() => setMenuOpen(false)}>Drayage</Link></li>
                         <li><Link to="/services/ftl" onClick={() => setMenuOpen(false)}>FTL</Link></li>
+                        <li><Link to="/services/drayage" onClick={() => setMenuOpen(false)}>Drayage</Link></li>
                         <li><Link to="/services/hazmat" onClick={() => setMenuOpen(false)}>Hazmat</Link></li>
                         <li><Link to="/services/transportation" onClick={() => setMenuOpen(false)}>Transportation</Link></li>
+                        <li><Link to="/services/end-to-end" onClick={() => setMenuOpen(false)}>End-to-End Transportation</Link></li>
+                        <li><Link to="/services/supply-chain" onClick={() => setMenuOpen(false)}>Supply Chain Solutions</Link></li>
+                        <li><Link to="/services/warehousing-storage" onClick={() => setMenuOpen(false)}>Warehousing &amp; Storage</Link></li>
                       </ul>
                     </div>
                   </div>

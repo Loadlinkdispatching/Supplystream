@@ -91,7 +91,7 @@ export default function AboutUs() {
         <div className="container" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 48, flexWrap: 'wrap', color: 'white', fontFamily: 'var(--font-mono)', fontSize: 13, letterSpacing: '0.12em', textTransform: 'uppercase' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
             <span style={{ width: 8, height: 8, background: '#10b981', borderRadius: '50%', boxShadow: '0 0 10px #10b981', animation: 'aboutPulse 2s infinite', display: 'inline-block' }}></span>
-            <span>24/7 Monitoring</span>
+            <span>Extended-Hours Support</span>
           </div>
           <span style={{ opacity: 0.2 }}>|</span>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
@@ -175,7 +175,7 @@ export default function AboutUs() {
             <ValueCard icon="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" label="Reliability" desc="Consistent on-time performance across every mode and market." i={0} />
             <ValueCard icon="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" label="Transparency" desc="Regular load updates and clear communication on every shipment." i={1} />
             <ValueCard icon="M12 2L4.5 20.29l.71.71L12 18l6.79 3 .71-.71L12 2z" label="Proactivity" desc="Anticipating disruptions and resolving issues before they impact operations." i={2} />
-            <ValueCard icon="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" label="People First" desc="Dedicated account teams and 24/7 operational support, not automated responses." i={3} />
+            <ValueCard icon="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" label="People First" desc="Dedicated account teams and extended-hours support, not automated responses." i={3} />
             <ValueCard icon="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z" label="Continuous Improvement" desc="We review every load to find ways to save time and cost." i={4} />
           </div>
         </div>

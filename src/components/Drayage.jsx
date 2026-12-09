@@ -15,7 +15,7 @@ export default function Drayage() {
             <div className="drayage-hero-tags">
               <span className="drayage-hero-tag">Port-to-Door Delivery</span>
               <span className="drayage-hero-tag">Load Updates</span>
-              <span className="drayage-hero-tag">24/7 Dispatch</span>
+              <span className="drayage-hero-tag">Extended-Hours Support</span>
             </div>
             <img
               src="/assets/images/industry/drayage.png"
@@ -45,7 +45,7 @@ export default function Drayage() {
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z" />
               </svg>
-              <span>24/7 Dispatch</span>
+              <span>Extended-Hours Support</span>
             </div>
           </div>
         </div>
@@ -79,7 +79,7 @@ export default function Drayage() {
               <h3 className="drayage-card-title">Rail Ramp Services</h3>
               <p className="drayage-card-text">
                 Seamless container transfers between rail ramps and final
-                destinations. Our network covers major rail terminals for efficient
+                destinations. Our carriers serve major rail terminals for efficient
                 intermodal connectivity.
               </p>
             </div>
@@ -146,8 +146,7 @@ export default function Drayage() {
             <div className="drayage-card">
               <h3 className="drayage-card-title">End-to-End Logistics Solutions</h3>
               <p className="drayage-card-text">
-                From port pickup to warehouse delivery and storage, we manage the
-                entire supply chain with precision and reliability.
+                We coordinate each move from port pickup to delivery.
               </p>
             </div>
             <div className="drayage-card">

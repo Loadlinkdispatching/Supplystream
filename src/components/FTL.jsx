@@ -14,9 +14,9 @@ export default function FTL() {
               solutions across North America.
             </p>
             <div className="ftl-hero-tags">
-              <span className="ftl-hero-tag">Dedicated Equipment</span>
+              <span className="ftl-hero-tag">Full Trailer for Your Load</span>
               <span className="ftl-hero-tag">Nationwide Coverage</span>
-              <span className="ftl-hero-tag">24/7 Support</span>
+              <span className="ftl-hero-tag">Extended-Hours Support</span>
             </div>
             <img
               src="/assets/images/industry/ftl.png"
@@ -32,7 +32,7 @@ export default function FTL() {
           <div className="ftl-banner-inner">
             <div className="ftl-banner-item">
               <span className="ftl-banner-dot" />
-              <span>Dedicated Equipment</span>
+              <span>Full Trailer for Your Load</span>
             </div>
             <span className="ftl-banner-sep">|</span>
             <div className="ftl-banner-item">
@@ -46,7 +46,7 @@ export default function FTL() {
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z" />
               </svg>
-              <span>24/7 Support</span>
+              <span>Extended-Hours Support</span>
             </div>
           </div>
         </div>

@@ -13,6 +13,7 @@ export default function ContactUs() {
     address: '',
     message: '',
     privacy: false,
+    smsConsent: false,
   });
   const [sending, setSending] = useState(false);
   const [status, setStatus] = useState(null); // 'success' | 'error' | null
@@ -39,12 +40,13 @@ export default function ContactUs() {
           company: formData.company,
           website: formData.website,
           address: formData.address,
-          message: formData.message,
+          message: `${formData.message}\n\nSMS consent: ${formData.smsConsent ? 'Yes - agreed to receive text messages' : 'No'}`,
+          sms_consent: formData.smsConsent ? 'Yes' : 'No',
         },
         EMAILJS.publicKey,
       );
       setStatus('success');
-      setFormData({ firstName: '', lastName: '', email: '', phone: '', company: '', website: '', address: '', message: '', privacy: false });
+      setFormData({ firstName: '', lastName: '', email: '', phone: '', company: '', website: '', address: '', message: '', privacy: false, smsConsent: false });
     } catch (err) {
       console.error('EmailJS error:', err);
       setStatus('error');
@@ -138,6 +140,12 @@ export default function ContactUs() {
                     <div className="cf-group cf-group-full">
                       <label htmlFor="message">Message <span className="cf-req">*</span></label>
                       <textarea id="message" name="message" placeholder="Tell us about your logistics needs..." rows={6} required value={formData.message} onChange={handleChange}></textarea>
+                    </div>
+                    <div className="cf-checkbox">
+                      <input type="checkbox" id="smsConsent" name="smsConsent" checked={formData.smsConsent} onChange={handleChange} />
+                      <label htmlFor="smsConsent">
+                        I agree to receive text messages from Supply Stream Corp. Msg and data rates may apply. Reply STOP to opt out. (Optional)
+                      </label>
                     </div>
                     <div className="cf-checkbox">
                       <input type="checkbox" id="privacy" name="privacy" checked={formData.privacy} onChange={handleChange} required />

@@ -23,7 +23,7 @@ export default function Hero() {
           </p>
           <div className="hero-actions">
             <a href="#services" className="hero-btn hero-btn-primary">Explore Solutions</a>
-            <a href="#industries" className="hero-btn hero-btn-secondary">View Industries</a>
+            <a href="#industries" className="hero-btn hero-btn-secondary">View Services</a>
           </div>
         </div>
       </div>

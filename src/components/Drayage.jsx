@@ -62,11 +62,8 @@ export default function Drayage() {
             with full visibility at every stage.
           </p>
           <p className="drayage-section-desc">
-            We also provide integrated storage and logistics support, handling a
-            wide range of cargo including standard containers, refrigerated units,
-            hazardous materials, and compressed gases. Our end-to-end solutions
-            are designed to support all types of freight with safety, compliance,
-            and efficiency.
+            We also arrange storage and special handling through partner facilities
+            for standard, refrigerated and hazmat containers.
           </p>
           <div className="drayage-grid">
             <div className="drayage-card">
@@ -114,7 +111,7 @@ export default function Drayage() {
           <div className="drayage-section-label">STORAGE &amp; SPECIAL HANDLING SOLUTIONS</div>
           <h2 className="drayage-section-title">Comprehensive Cargo Support</h2>
           <p className="drayage-section-desc">
-            We also provide secure storage services and specialized cargo handling
+            Through partner facilities, we arrange storage and special handling
             for a wide range of freight types, including:
           </p>
           <div className="drayage-storage-list">
